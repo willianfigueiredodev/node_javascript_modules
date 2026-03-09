@@ -1,0 +1,14 @@
+{
+  "name": "shopee-cart",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compras inspirado na Shopee - executado no terminal",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "author": "DIO Student",
+  "license": "MIT"
+}
